@@ -1,5 +1,6 @@
-import { Component, type ErrorInfo, type ReactNode } from 'react';
+import { Component, useState, type ErrorInfo, type ReactNode } from 'react';
 import { AppRouter } from '@/routes/AppRouter';
+import { Preloader } from '@/components/Preloader';
 
 interface ErrorBoundaryState {
   hasError: boolean;
@@ -33,8 +34,13 @@ class AppErrorBoundary extends Component<{ children: ReactNode }, ErrorBoundaryS
 }
 
 export default function App() {
+  const [showPreloader, setShowPreloader] = useState(true);
+
   return (
     <AppErrorBoundary>
+      {showPreloader && (
+        <Preloader onComplete={() => setShowPreloader(false)} />
+      )}
       <AppRouter />
     </AppErrorBoundary>
   );
