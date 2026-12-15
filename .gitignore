@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build outputs
+dist
+dist-ssr
+*.local
+functions/lib
+.firebase
+.runtimeconfig.json
+
+# Environment variables & Secrets
+.env
+.env.local
+.env.*.local
+*.env
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
