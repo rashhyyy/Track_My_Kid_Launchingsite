@@ -119,7 +119,7 @@ export function FaqSection() {
             <button
               type="button"
               onClick={handleToggleAll}
-              className="group inline-flex items-center gap-2 rounded-full border border-[#F2DFB6] bg-white px-5 py-2.5 text-[13px] font-semibold text-[#0F2942] shadow-2xs transition hover:border-[#D99B26] hover:bg-[#FFFDF8]"
+              className="btn-pop group inline-flex items-center gap-2 rounded-full border border-[#F2DFB6] bg-white px-5 py-2.5 text-[13px] font-semibold text-[#0F2942] shadow-2xs hover:border-[#D99B26] hover:bg-[#FFFDF8] hover:shadow-sm"
             >
               <span>{allExpanded ? 'Collapse all FAQs' : 'Browse all FAQs'}</span>
               <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />

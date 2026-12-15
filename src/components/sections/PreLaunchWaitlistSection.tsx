@@ -172,7 +172,7 @@ export function PreLaunchWaitlistSection() {
                 <button
                   type="button"
                   onClick={() => setSubmittedName(null)}
-                  className="mt-6 rounded-full border border-slate-200 px-6 py-2.5 text-xs font-semibold text-[#0F2942] transition hover:bg-slate-50"
+                  className="btn-pop mt-6 rounded-full border border-slate-200 px-6 py-2.5 text-xs font-semibold text-[#0F2942] hover:bg-slate-50"
                 >
                   Register another contact
                 </button>
@@ -256,7 +256,7 @@ export function PreLaunchWaitlistSection() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="group mt-2 flex w-full items-center justify-center gap-2 rounded-full bg-[#0F2942] py-3.5 text-[14px] font-semibold text-white shadow-md transition hover:bg-[#173A5C] active:scale-[0.99] disabled:opacity-60"
+                    className="btn-pop group mt-2 flex w-full items-center justify-center gap-2 rounded-full bg-[#0F2942] py-3.5 text-[14px] font-semibold text-white shadow-md hover:bg-[#173A5C] hover:shadow-lg disabled:opacity-60"
                   >
                     <span>
                       {isSubmitting ? 'Joining...' : 'Join the Waitlist'}

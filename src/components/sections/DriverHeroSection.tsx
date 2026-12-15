@@ -67,7 +67,7 @@ export function DriverHeroSection({ onOpenWaitlist }: DriverHeroSectionProps) {
             <button
               type="button"
               onClick={onOpenWaitlist}
-              className="group inline-flex items-center gap-2 rounded-full bg-[#E2A322] px-6 py-3 text-[13.5px] font-bold text-[#081F36] shadow-md transition hover:bg-[#EDA927] active:scale-[0.98]"
+              className="btn-pop group inline-flex items-center gap-2 rounded-full bg-[#E2A322] px-6 py-3 text-[13.5px] font-bold text-[#081F36] shadow-md hover:bg-[#EDA927] hover:shadow-lg"
             >
               <span>Join the Waitlist</span>
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />

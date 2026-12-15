@@ -55,7 +55,7 @@ export function ChatMessage({
               <button
                 type="button"
                 onClick={onGoToWaitlist}
-                className="group mt-2 inline-flex items-center gap-1.5 rounded-lg bg-[#3478F6] px-3 py-1.5 text-[11.5px] font-semibold text-white shadow-2xs transition hover:bg-[#2463DC] active:scale-[0.98]"
+                className="btn-pop group mt-2 inline-flex items-center gap-1.5 rounded-lg bg-[#3478F6] px-3 py-1.5 text-[11.5px] font-semibold text-white shadow-2xs hover:bg-[#2463DC]"
               >
                 <Sparkles className="h-3 w-3" />
                 <span>Go to Waitlist</span>

@@ -99,7 +99,7 @@ export function HowItWorksSection() {
           >
             <a
               href="#why-track-my-kid"
-              className="group inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3 text-[13.5px] font-semibold text-[#0F2942] shadow-2xs transition hover:border-slate-300 hover:bg-slate-50"
+              className="btn-pop group inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3 text-[13.5px] font-semibold text-[#0F2942] shadow-2xs hover:border-slate-300 hover:bg-slate-50 hover:shadow-sm"
             >
               <span>Full walkthrough</span>
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />

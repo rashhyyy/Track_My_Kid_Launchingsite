@@ -139,7 +139,7 @@ export function ChatbotWindow({
               <button
                 type="button"
                 onClick={onShowQuestions}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-[#3478F6]/25 bg-[#F4F7FB] px-3 py-1.5 text-[11.5px] font-semibold text-[#172B45] transition hover:border-[#3478F6] hover:bg-[#3478F6]/5 hover:text-[#3478F6]"
+                className="btn-pop inline-flex items-center gap-1.5 rounded-xl border border-[#3478F6]/25 bg-[#F4F7FB] px-3 py-1.5 text-[11.5px] font-semibold text-[#172B45] hover:border-[#3478F6] hover:bg-[#3478F6]/5 hover:text-[#3478F6]"
               >
                 <HelpCircle className="h-3.5 w-3.5 text-[#3478F6]" />
                 <span>Ask another question</span>
@@ -154,7 +154,7 @@ export function ChatbotWindow({
                     : 'WhatsApp number not configured yet'
                 }
                 onClick={handleOpenWhatsAppFollowUp}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#142B4D] px-3 py-1.5 text-[11.5px] font-semibold text-white transition hover:bg-[#1E3F70] disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-500"
+                className="btn-pop inline-flex items-center gap-1.5 rounded-xl bg-[#142B4D] px-3 py-1.5 text-[11.5px] font-semibold text-white hover:bg-[#1E3F70] disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-500"
               >
                 <MessageCircle
                   className={`h-3.5 w-3.5 ${

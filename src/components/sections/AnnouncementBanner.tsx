@@ -17,10 +17,10 @@ export function AnnouncementBanner({ onOpenWaitlist }: AnnouncementBannerProps) 
         <button
           type="button"
           onClick={onOpenWaitlist}
-          className="inline-flex items-center gap-1 font-bold text-[#9E6600] underline decoration-[#C88A16] underline-offset-4 transition hover:text-[#784D00]"
+          className="btn-pop group inline-flex items-center gap-1 font-bold text-[#9E6600] underline decoration-[#C88A16] underline-offset-4 hover:text-[#784D00]"
         >
           <span>Join now</span>
-          <ArrowRight className="h-3.5 w-3.5" />
+          <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
         </button>
       </div>
     </div>

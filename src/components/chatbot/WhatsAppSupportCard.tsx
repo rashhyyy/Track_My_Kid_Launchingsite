@@ -33,7 +33,7 @@ export function WhatsAppSupportCard() {
             type="button"
             disabled={!isConfigured}
             onClick={handleOpenWhatsApp}
-            className="mt-2.5 inline-flex items-center gap-1.5 rounded-xl bg-[#142B4D] px-3 py-1.5 text-[11.5px] font-semibold text-white shadow-2xs transition hover:bg-[#1E3F70] active:scale-[0.98] disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-500"
+            className="btn-pop mt-2.5 inline-flex items-center gap-1.5 rounded-xl bg-[#142B4D] px-3 py-1.5 text-[11.5px] font-semibold text-white shadow-2xs hover:bg-[#1E3F70] disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-500"
           >
             <MessageCircle
               className={`h-3.5 w-3.5 ${

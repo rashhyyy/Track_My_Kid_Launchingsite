@@ -68,7 +68,7 @@ export function AboutUsSection() {
           <div className="mt-7">
             <a
               href="#our-solution"
-              className="group inline-flex items-center gap-2 rounded-xl border border-slate-200/80 bg-white px-5 py-3 text-[13.5px] font-semibold text-[#0F2942] shadow-2xs transition hover:border-slate-300 hover:bg-slate-50"
+              className="btn-pop group inline-flex items-center gap-2 rounded-xl border border-slate-200/80 bg-white px-5 py-3 text-[13.5px] font-semibold text-[#0F2942] shadow-2xs hover:border-slate-300 hover:bg-slate-50 hover:shadow-sm"
             >
               <span>More about the project</span>
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
@@ -78,7 +78,7 @@ export function AboutUsSection() {
           <div className="mt-6 flex flex-wrap items-center gap-2.5">
             <a
               href="#parent-app"
-              className="inline-flex items-center gap-2 rounded-full border border-slate-200/80 bg-white px-4 py-1.5 text-[12px] font-semibold text-[#0F2942] shadow-2xs transition hover:border-[#E5B84B]"
+              className="btn-pop inline-flex items-center gap-2 rounded-full border border-slate-200/80 bg-white px-4 py-1.5 text-[12px] font-semibold text-[#0F2942] shadow-2xs hover:border-[#E5B84B]"
             >
               <Users className="h-3.5 w-3.5 text-[#C88A16]" />
               <span>Parent App</span>
@@ -86,7 +86,7 @@ export function AboutUsSection() {
 
             <a
               href="#driver-app"
-              className="inline-flex items-center gap-2 rounded-full border border-slate-200/80 bg-white px-4 py-1.5 text-[12px] font-semibold text-[#0F2942] shadow-2xs transition hover:border-[#E5B84B]"
+              className="btn-pop inline-flex items-center gap-2 rounded-full border border-slate-200/80 bg-white px-4 py-1.5 text-[12px] font-semibold text-[#0F2942] shadow-2xs hover:border-[#E5B84B]"
             >
               <Compass className="h-3.5 w-3.5 text-[#C88A16]" />
               <span>Driver &amp; Attendant App</span>

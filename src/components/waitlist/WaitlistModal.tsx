@@ -523,7 +523,7 @@ export function WaitlistModal({ isOpen, onClose }: WaitlistModalProps) {
                       <button
                         type="submit"
                         disabled={isOpeningAction}
-                        className={`group mt-1 flex w-full items-center justify-center gap-2 rounded-full py-3.5 text-sm font-bold text-white shadow-md transition active:scale-[0.99] disabled:opacity-60 ${
+                        className={`btn-pop group mt-1 flex w-full items-center justify-center gap-2 rounded-full py-3.5 text-sm font-bold text-white shadow-md hover:shadow-lg disabled:opacity-60 ${
                           contactMethod === 'whatsapp'
                             ? 'bg-emerald-600 hover:bg-emerald-700'
                             : 'bg-[#0F2942] hover:bg-[#173A5C]'
@@ -591,7 +591,7 @@ export function WaitlistModal({ isOpen, onClose }: WaitlistModalProps) {
                         <button
                           type="button"
                           onClick={handleReopenContact}
-                          className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full bg-[#0F2942] px-4 py-3 text-xs font-bold text-white shadow-sm transition hover:bg-[#173A5C]"
+                          className="btn-pop inline-flex flex-1 items-center justify-center gap-1.5 rounded-full bg-[#0F2942] px-4 py-3 text-xs font-bold text-white shadow-sm hover:bg-[#173A5C]"
                         >
                           <span>
                             {contactMethod === 'whatsapp'
@@ -605,7 +605,7 @@ export function WaitlistModal({ isOpen, onClose }: WaitlistModalProps) {
                       <button
                         type="button"
                         onClick={handleClose}
-                        className="inline-flex flex-1 items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-3 text-xs font-bold text-[#0F2942] transition hover:bg-slate-50"
+                        className="btn-pop inline-flex flex-1 items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-3 text-xs font-bold text-[#0F2942] hover:bg-slate-50"
                       >
                         Done
                       </button>

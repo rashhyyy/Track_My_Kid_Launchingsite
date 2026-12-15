@@ -141,7 +141,7 @@ export function AppShowcaseSection() {
             <button
               type="button"
               onClick={() => handleSelectApp('parent')}
-              className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13.5px] font-semibold transition-all ${
+              className={`btn-pop inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13.5px] font-semibold ${
                 activeApp === 'parent'
                   ? 'bg-[#0F2942] text-white shadow-sm'
                   : 'text-slate-600 hover:text-[#0F2942]'
@@ -154,7 +154,7 @@ export function AppShowcaseSection() {
             <button
               type="button"
               onClick={() => handleSelectApp('driver')}
-              className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13.5px] font-semibold transition-all ${
+              className={`btn-pop inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13.5px] font-semibold ${
                 activeApp === 'driver'
                   ? 'bg-[#0F2942] text-white shadow-sm'
                   : 'text-slate-600 hover:text-[#0F2942]'

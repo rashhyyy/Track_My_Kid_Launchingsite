@@ -68,7 +68,7 @@ export function Navbar({ activeLink = 'Home', onOpenWaitlist }: NavbarProps) {
           <button
             type="button"
             onClick={onOpenWaitlist}
-            className="hidden rounded-full bg-[#0F2942] px-6 py-2.5 text-[13.5px] font-semibold text-white shadow-sm transition hover:bg-[#173A5C] active:scale-[0.98] sm:inline-flex"
+            className="btn-pop hidden rounded-full bg-[#0F2942] px-6 py-2.5 text-[13.5px] font-semibold text-white shadow-sm hover:bg-[#173A5C] hover:shadow-md sm:inline-flex"
           >
             Join the Waitlist
           </button>
@@ -76,7 +76,7 @@ export function Navbar({ activeLink = 'Home', onOpenWaitlist }: NavbarProps) {
           <button
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-[#0F2942] lg:hidden"
+            className="btn-pop inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-[#0F2942] lg:hidden"
             aria-label="Toggle navigation menu"
           >
             {mobileMenuOpen ? (
@@ -121,7 +121,7 @@ export function Navbar({ activeLink = 'Home', onOpenWaitlist }: NavbarProps) {
                   setMobileMenuOpen(false);
                   onOpenWaitlist();
                 }}
-                className="mt-2 w-full rounded-full bg-[#0F2942] px-5 py-2.5 text-sm font-semibold text-white"
+                className="btn-pop mt-2 w-full rounded-full bg-[#0F2942] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#173A5C]"
               >
                 Join the Waitlist
               </button>

@@ -97,7 +97,7 @@ export function Footer({ onOpenWaitlist }: FooterProps) {
               <button
                 type="button"
                 onClick={onOpenWaitlist}
-                className="group inline-flex items-center gap-2 rounded-full bg-[#E2A322] px-5 py-2.5 text-[13px] font-bold text-[#081F36] shadow-sm transition hover:bg-[#EDA927] active:scale-[0.98]"
+                className="btn-pop group inline-flex items-center gap-2 rounded-full bg-[#E2A322] px-5 py-2.5 text-[13px] font-bold text-[#081F36] shadow-sm hover:bg-[#EDA927] hover:shadow-md"
               >
                 <span>Join the Waitlist</span>
                 <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
