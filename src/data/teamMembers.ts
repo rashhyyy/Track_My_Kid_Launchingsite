@@ -3,7 +3,7 @@ export interface TeamMember {
   name: string;
   initials: string;
   email: string;
-  /** Temporary placeholder flag — replace example.com emails before public launch */
+  /** Temporary placeholder flag — set true if using an example.com placeholder */
   isPlaceholderEmail?: boolean;
   /** Optional real profile photo URL to replace the initials avatar */
   avatarUrl?: string;
@@ -16,8 +16,8 @@ export interface TeamMember {
 export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'rashmi',
-    name: 'Rashmi G. R. N. Gamage',
-    initials: 'RG',
+    name: 'Rashmi',
+    initials: 'RA',
     email: 'rashminishadini2002@gmail.com',
     isPlaceholderEmail: false,
   },
@@ -25,14 +25,14 @@ export const TEAM_MEMBERS: TeamMember[] = [
     id: 'lakshani',
     name: 'Lakshani',
     initials: 'LA',
-    email: 'lakshani@example.com', // Temporary placeholder — update before public release
-    isPlaceholderEmail: true,
+    email: 'lakshaninavoda@gmail.com',
+    isPlaceholderEmail: false,
   },
   {
     id: 'uwasara',
     name: 'Uwasara',
     initials: 'UW',
-    email: 'uwasara@example.com', // Temporary placeholder — update before public release
-    isPlaceholderEmail: true,
+    email: 'uwasaragunathunga@gmail.com',
+    isPlaceholderEmail: false,
   },
 ];
